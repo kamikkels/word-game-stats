@@ -1,4 +1,4 @@
-# Word Game Stats
+# Word Game Stats test1
 A collection of scripts for evaluating game states in different word games 
 
 ## Tile Game Hand Analyzer
